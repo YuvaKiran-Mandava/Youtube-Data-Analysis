@@ -14,8 +14,19 @@ Exploratory data analysis of the **Top 1,000 Most Subscribed YouTube Channels** 
 - **Start Years:** Most top channels launched between 2011 and 2015, peaking in 2014 (119 channels).
 - **Views vs. Subscribers:** Strong positive correlation (`0.828` across 990 channels with recorded views), led by *T-Series*, *Cocomelon - Nursery Rhymes*, and *SET India*.
 
-## Preview
-![Video Views vs. Subscribers] ((video_views_vs_subscribers(Top_900_Youtube_Channels.png))
+## Previews
+
+### 1. Distribution of Subscriber Counts
+![Subscriber Counts Histogram](subscribers_histogram.png)
+
+### 2. Share of Top Channels by Category
+![Channel Categories Pie Chart](channel_categories_pie.png)
+
+### 3. Channel Start Years (Excluding 1970 Placeholder)
+![Channel Start Years Box Plot](channel_start_years_boxplot.png)
+
+### 4. Video Views vs. Subscribers
+![Video Views vs. Subscribers](video_views_vs_subscribers.png)
 
 ## How to Run
 1. Open `youtube_data_analysis.ipynb` in Google Colab using the **Open in Colab** badge inside the notebook.
